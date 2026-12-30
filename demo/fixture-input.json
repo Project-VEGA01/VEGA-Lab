@@ -1,0 +1,2179 @@
+{
+  "charts": [
+    {
+      "expiry": null,
+      "instrument_id": "fixture:NIFTY_INDEX",
+      "provenance": "fixture",
+      "role": "NIFTY_INDEX",
+      "strike": null,
+      "tick_size": 0.05
+    },
+    {
+      "expiry": null,
+      "instrument_id": "fixture:SENSEX_INDEX",
+      "provenance": "fixture",
+      "role": "SENSEX_INDEX",
+      "strike": null,
+      "tick_size": 0.05
+    },
+    {
+      "expiry": "2000-01-06",
+      "instrument_id": "fixture:NIFTY_CE",
+      "provenance": "fixture",
+      "role": "NIFTY_CE",
+      "strike": 500,
+      "tick_size": 0.05
+    },
+    {
+      "expiry": "2000-01-06",
+      "instrument_id": "fixture:SENSEX_CE",
+      "provenance": "fixture",
+      "role": "SENSEX_CE",
+      "strike": 820,
+      "tick_size": 0.05
+    },
+    {
+      "expiry": "2000-01-06",
+      "instrument_id": "fixture:NIFTY_PE",
+      "provenance": "fixture",
+      "role": "NIFTY_PE",
+      "strike": 500,
+      "tick_size": 0.05
+    },
+    {
+      "expiry": "2000-01-06",
+      "instrument_id": "fixture:SENSEX_PE",
+      "provenance": "fixture",
+      "role": "SENSEX_PE",
+      "strike": 820,
+      "tick_size": 0.05
+    }
+  ],
+  "frames": [
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 110.8,
+          "complete": true,
+          "high": 112.3,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 110.5,
+          "open": 112.0,
+          "start": "2000-01-03T10:00:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 518.0,
+          "complete": true,
+          "high": 520.5,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 517.5,
+          "open": 520.0,
+          "start": "2000-01-03T10:00:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 97.1,
+          "complete": true,
+          "high": 97.38,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 95.72,
+          "open": 96.0,
+          "start": "2000-01-03T10:00:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 156.6,
+          "complete": true,
+          "high": 158.35,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 156.25,
+          "open": 158.0,
+          "start": "2000-01-03T10:00:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 853.3,
+          "complete": true,
+          "high": 857.92,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 852.38,
+          "open": 857.0,
+          "start": "2000-01-03T10:00:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 135.6,
+          "complete": true,
+          "high": 136.0,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 133.6,
+          "open": 134.0,
+          "start": "2000-01-03T10:00:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:01:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 109.75,
+          "complete": true,
+          "high": 111.52,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 109.36,
+          "open": 111.04,
+          "start": "2000-01-03T10:01:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 516.15,
+          "complete": true,
+          "high": 518.4,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 515.6,
+          "open": 518.0,
+          "start": "2000-01-03T10:01:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 98.01,
+          "complete": true,
+          "high": 98.42,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 96.88,
+          "open": 97.29,
+          "start": "2000-01-03T10:01:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 155.2,
+          "complete": true,
+          "high": 157.16,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 154.92,
+          "open": 156.74,
+          "start": "2000-01-03T10:01:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 849.78,
+          "complete": true,
+          "high": 855.34,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 848.86,
+          "open": 853.95,
+          "start": "2000-01-03T10:01:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 136.88,
+          "complete": true,
+          "high": 137.52,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 135.28,
+          "open": 136.28,
+          "start": "2000-01-03T10:01:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:02:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 108.37,
+          "complete": true,
+          "high": 110.14,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 108.1,
+          "open": 109.75,
+          "start": "2000-01-03T10:02:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 513.65,
+          "complete": true,
+          "high": 516.7,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 512.9,
+          "open": 516.15,
+          "start": "2000-01-03T10:02:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 99.25,
+          "complete": true,
+          "high": 99.52,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 97.59,
+          "open": 98.01,
+          "start": "2000-01-03T10:02:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 153.91,
+          "complete": true,
+          "high": 155.48,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 153.52,
+          "open": 155.2,
+          "start": "2000-01-03T10:02:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 844.33,
+          "complete": true,
+          "high": 846.18,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 842.01,
+          "open": 845.25,
+          "start": "2000-01-03T10:02:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 138.6,
+          "complete": true,
+          "high": 139.12,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 136.24,
+          "open": 136.88,
+          "start": "2000-01-03T10:02:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:03:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 107.32,
+          "complete": true,
+          "high": 108.64,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 106.96,
+          "open": 108.37,
+          "start": "2000-01-03T10:03:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 512.35,
+          "complete": true,
+          "high": 514.4,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 511.6,
+          "open": 513.65,
+          "start": "2000-01-03T10:03:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 100.87,
+          "complete": true,
+          "high": 101.56,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 100.32,
+          "open": 100.59,
+          "start": "2000-01-03T10:03:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 152.16,
+          "complete": true,
+          "high": 154.29,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 151.63,
+          "open": 153.91,
+          "start": "2000-01-03T10:03:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 842.94,
+          "complete": true,
+          "high": 846.64,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 841.46,
+          "open": 844.33,
+          "start": "2000-01-03T10:03:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 140.44,
+          "complete": true,
+          "high": 140.8,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 138.08,
+          "open": 138.6,
+          "start": "2000-01-03T10:03:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:04:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 106.0,
+          "complete": true,
+          "high": 107.68,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 105.76,
+          "open": 107.32,
+          "start": "2000-01-03T10:04:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 510.1,
+          "complete": true,
+          "high": 513.1,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 509.6,
+          "open": 512.35,
+          "start": "2000-01-03T10:04:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 101.28,
+          "complete": true,
+          "high": 101.72,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 100.18,
+          "open": 100.87,
+          "start": "2000-01-03T10:04:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 151.25,
+          "complete": true,
+          "high": 152.68,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 150.72,
+          "open": 152.16,
+          "start": "2000-01-03T10:04:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 838.96,
+          "complete": true,
+          "high": 844.42,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 837.76,
+          "open": 842.94,
+          "start": "2000-01-03T10:04:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 141.84,
+          "complete": true,
+          "high": 142.32,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 140.08,
+          "open": 140.44,
+          "start": "2000-01-03T10:04:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:05:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 104.89,
+          "complete": true,
+          "high": 106.24,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 104.56,
+          "open": 106.0,
+          "start": "2000-01-03T10:05:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 507.15,
+          "complete": true,
+          "high": 508.15,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 505.9,
+          "open": 507.65,
+          "start": "2000-01-03T10:05:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 102.46,
+          "complete": true,
+          "high": 102.82,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 100.84,
+          "open": 101.28,
+          "start": "2000-01-03T10:05:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 149.67,
+          "complete": true,
+          "high": 151.77,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 149.32,
+          "open": 151.25,
+          "start": "2000-01-03T10:05:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 834.71,
+          "complete": true,
+          "high": 840.16,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 833.88,
+          "open": 838.96,
+          "start": "2000-01-03T10:05:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 143.6,
+          "complete": true,
+          "high": 143.92,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 141.36,
+          "open": 141.84,
+          "start": "2000-01-03T10:05:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:06:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 103.39,
+          "complete": true,
+          "high": 105.22,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 102.94,
+          "open": 104.89,
+          "start": "2000-01-03T10:06:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 506.4,
+          "complete": true,
+          "high": 508.4,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 505.6,
+          "open": 507.15,
+          "start": "2000-01-03T10:06:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 103.73,
+          "complete": true,
+          "high": 103.98,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 102.1,
+          "open": 102.46,
+          "start": "2000-01-03T10:06:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 147.6,
+          "complete": true,
+          "high": 148.31,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 146.73,
+          "open": 147.96,
+          "start": "2000-01-03T10:06:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 831.47,
+          "complete": true,
+          "high": 835.54,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 830.36,
+          "open": 834.71,
+          "start": "2000-01-03T10:06:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 145.08,
+          "complete": true,
+          "high": 145.52,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 143.28,
+          "open": 143.6,
+          "start": "2000-01-03T10:06:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:07:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 102.61,
+          "complete": true,
+          "high": 103.84,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 102.16,
+          "open": 103.39,
+          "start": "2000-01-03T10:07:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 504.25,
+          "complete": true,
+          "high": 507.2,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 503.6,
+          "open": 506.4,
+          "start": "2000-01-03T10:07:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 104.69,
+          "complete": true,
+          "high": 105.02,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 103.48,
+          "open": 103.73,
+          "start": "2000-01-03T10:07:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 147.08,
+          "complete": true,
+          "high": 148.48,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 146.52,
+          "open": 147.6,
+          "start": "2000-01-03T10:07:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 827.4,
+          "complete": true,
+          "high": 832.58,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 826.66,
+          "open": 831.47,
+          "start": "2000-01-03T10:07:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 147.08,
+          "complete": true,
+          "high": 147.68,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 144.64,
+          "open": 145.08,
+          "start": "2000-01-03T10:07:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:08:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 101.26,
+          "complete": true,
+          "high": 103.06,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 100.96,
+          "open": 102.61,
+          "start": "2000-01-03T10:08:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 501.95,
+          "complete": true,
+          "high": 504.9,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 501.5,
+          "open": 504.25,
+          "start": "2000-01-03T10:08:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 105.9,
+          "complete": true,
+          "high": 106.12,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 104.36,
+          "open": 104.69,
+          "start": "2000-01-03T10:08:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 145.57,
+          "complete": true,
+          "high": 147.64,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 145.12,
+          "open": 147.08,
+          "start": "2000-01-03T10:08:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 823.98,
+          "complete": true,
+          "high": 828.14,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 822.96,
+          "open": 827.4,
+          "start": "2000-01-03T10:08:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 148.12,
+          "complete": true,
+          "high": 148.72,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 146.48,
+          "open": 147.08,
+          "start": "2000-01-03T10:08:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:09:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 99.49,
+          "complete": true,
+          "high": 100.09,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 98.74,
+          "open": 99.79,
+          "start": "2000-01-03T10:09:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 500.2,
+          "complete": true,
+          "high": 502.4,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 499.6,
+          "open": 501.95,
+          "start": "2000-01-03T10:09:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 106.92,
+          "complete": true,
+          "high": 107.22,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 105.68,
+          "open": 105.9,
+          "start": "2000-01-03T10:09:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 143.97,
+          "complete": true,
+          "high": 146.03,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 143.65,
+          "open": 145.57,
+          "start": "2000-01-03T10:09:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 819.35,
+          "complete": true,
+          "high": 825.0,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 817.97,
+          "open": 823.98,
+          "start": "2000-01-03T10:09:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 149.92,
+          "complete": true,
+          "high": 150.32,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 147.52,
+          "open": 148.12,
+          "start": "2000-01-03T10:09:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:10:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 99.04,
+          "complete": true,
+          "high": 100.24,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 98.56,
+          "open": 99.49,
+          "start": "2000-01-03T10:10:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 498.0,
+          "complete": true,
+          "high": 500.8,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 497.6,
+          "open": 500.2,
+          "start": "2000-01-03T10:10:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 108.29,
+          "complete": true,
+          "high": 108.7,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 106.61,
+          "open": 106.92,
+          "start": "2000-01-03T10:10:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 142.74,
+          "complete": true,
+          "high": 144.28,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 142.32,
+          "open": 143.97,
+          "start": "2000-01-03T10:10:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 816.95,
+          "complete": true,
+          "high": 820.74,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 815.56,
+          "open": 819.35,
+          "start": "2000-01-03T10:10:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 152.28,
+          "complete": true,
+          "high": 153.28,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 151.48,
+          "open": 151.88,
+          "start": "2000-01-03T10:10:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:11:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 97.75,
+          "complete": true,
+          "high": 99.52,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 97.36,
+          "open": 99.04,
+          "start": "2000-01-03T10:11:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 496.15,
+          "complete": true,
+          "high": 498.4,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 495.6,
+          "open": 498.0,
+          "start": "2000-01-03T10:11:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 109.01,
+          "complete": true,
+          "high": 109.42,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 107.88,
+          "open": 108.29,
+          "start": "2000-01-03T10:11:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 141.2,
+          "complete": true,
+          "high": 143.16,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 140.92,
+          "open": 142.74,
+          "start": "2000-01-03T10:11:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 812.78,
+          "complete": true,
+          "high": 818.34,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 811.86,
+          "open": 816.95,
+          "start": "2000-01-03T10:11:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 152.88,
+          "complete": true,
+          "high": 153.52,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 151.28,
+          "open": 152.28,
+          "start": "2000-01-03T10:11:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:12:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 96.37,
+          "complete": true,
+          "high": 98.14,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 96.1,
+          "open": 97.75,
+          "start": "2000-01-03T10:12:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 493.65,
+          "complete": true,
+          "high": 496.7,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 492.9,
+          "open": 496.15,
+          "start": "2000-01-03T10:12:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 110.25,
+          "complete": true,
+          "high": 110.52,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 108.59,
+          "open": 109.01,
+          "start": "2000-01-03T10:12:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 139.91,
+          "complete": true,
+          "high": 141.48,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 139.52,
+          "open": 141.2,
+          "start": "2000-01-03T10:12:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 807.33,
+          "complete": true,
+          "high": 809.18,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 805.01,
+          "open": 808.25,
+          "start": "2000-01-03T10:12:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 154.6,
+          "complete": true,
+          "high": 155.12,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 152.24,
+          "open": 152.88,
+          "start": "2000-01-03T10:12:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:13:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 95.32,
+          "complete": true,
+          "high": 96.64,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 94.96,
+          "open": 96.37,
+          "start": "2000-01-03T10:13:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 492.35,
+          "complete": true,
+          "high": 494.4,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 491.6,
+          "open": 493.65,
+          "start": "2000-01-03T10:13:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 111.87,
+          "complete": true,
+          "high": 112.56,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 111.32,
+          "open": 111.59,
+          "start": "2000-01-03T10:13:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 138.16,
+          "complete": true,
+          "high": 140.29,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 137.63,
+          "open": 139.91,
+          "start": "2000-01-03T10:13:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 805.94,
+          "complete": true,
+          "high": 809.64,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 804.46,
+          "open": 807.33,
+          "start": "2000-01-03T10:13:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 156.44,
+          "complete": true,
+          "high": 156.8,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 154.08,
+          "open": 154.6,
+          "start": "2000-01-03T10:13:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:14:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 94.0,
+          "complete": true,
+          "high": 95.68,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 93.76,
+          "open": 95.32,
+          "start": "2000-01-03T10:14:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 490.1,
+          "complete": true,
+          "high": 493.1,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 489.6,
+          "open": 492.35,
+          "start": "2000-01-03T10:14:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 112.28,
+          "complete": true,
+          "high": 112.72,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 111.18,
+          "open": 111.87,
+          "start": "2000-01-03T10:14:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 137.25,
+          "complete": true,
+          "high": 138.68,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 136.72,
+          "open": 138.16,
+          "start": "2000-01-03T10:14:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 801.96,
+          "complete": true,
+          "high": 807.42,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 800.76,
+          "open": 805.94,
+          "start": "2000-01-03T10:14:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 157.84,
+          "complete": true,
+          "high": 158.32,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 156.08,
+          "open": 156.44,
+          "start": "2000-01-03T10:14:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:15:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 92.89,
+          "complete": true,
+          "high": 94.24,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 92.56,
+          "open": 94.0,
+          "start": "2000-01-03T10:15:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 487.15,
+          "complete": true,
+          "high": 488.15,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 485.9,
+          "open": 487.65,
+          "start": "2000-01-03T10:15:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 113.46,
+          "complete": true,
+          "high": 113.82,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 111.84,
+          "open": 112.28,
+          "start": "2000-01-03T10:15:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 135.67,
+          "complete": true,
+          "high": 137.77,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 135.32,
+          "open": 137.25,
+          "start": "2000-01-03T10:15:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 797.71,
+          "complete": true,
+          "high": 803.16,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 796.88,
+          "open": 801.96,
+          "start": "2000-01-03T10:15:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 159.6,
+          "complete": true,
+          "high": 159.92,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 157.36,
+          "open": 157.84,
+          "start": "2000-01-03T10:15:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:16:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 91.39,
+          "complete": true,
+          "high": 93.22,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 90.94,
+          "open": 92.89,
+          "start": "2000-01-03T10:16:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 486.4,
+          "complete": true,
+          "high": 488.4,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 485.6,
+          "open": 487.15,
+          "start": "2000-01-03T10:16:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 114.73,
+          "complete": true,
+          "high": 114.98,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 113.11,
+          "open": 113.46,
+          "start": "2000-01-03T10:16:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 133.61,
+          "complete": true,
+          "high": 134.31,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 132.73,
+          "open": 133.96,
+          "start": "2000-01-03T10:16:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 794.47,
+          "complete": true,
+          "high": 798.54,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 793.36,
+          "open": 797.71,
+          "start": "2000-01-03T10:16:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 161.08,
+          "complete": true,
+          "high": 161.52,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 159.28,
+          "open": 159.6,
+          "start": "2000-01-03T10:16:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:17:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 90.61,
+          "complete": true,
+          "high": 91.84,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 90.16,
+          "open": 91.39,
+          "start": "2000-01-03T10:17:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 484.25,
+          "complete": true,
+          "high": 487.2,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 483.6,
+          "open": 486.4,
+          "start": "2000-01-03T10:17:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 115.69,
+          "complete": true,
+          "high": 116.02,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 114.48,
+          "open": 114.73,
+          "start": "2000-01-03T10:17:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 133.08,
+          "complete": true,
+          "high": 134.48,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 132.52,
+          "open": 133.61,
+          "start": "2000-01-03T10:17:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 790.4,
+          "complete": true,
+          "high": 795.58,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 789.66,
+          "open": 794.47,
+          "start": "2000-01-03T10:17:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 163.08,
+          "complete": true,
+          "high": 163.68,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 160.64,
+          "open": 161.08,
+          "start": "2000-01-03T10:17:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:18:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 89.2,
+          "complete": true,
+          "high": 90.7,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 88.9,
+          "open": 90.4,
+          "start": "2000-01-03T10:18:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 482.0,
+          "complete": true,
+          "high": 484.5,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 481.5,
+          "open": 484.0,
+          "start": "2000-01-03T10:18:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 116.9,
+          "complete": true,
+          "high": 117.18,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 115.53,
+          "open": 115.8,
+          "start": "2000-01-03T10:18:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 131.4,
+          "complete": true,
+          "high": 133.15,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 131.05,
+          "open": 132.8,
+          "start": "2000-01-03T10:18:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 786.7,
+          "complete": true,
+          "high": 791.33,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 785.77,
+          "open": 790.4,
+          "start": "2000-01-03T10:18:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 164.4,
+          "complete": true,
+          "high": 164.8,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 162.4,
+          "open": 162.8,
+          "start": "2000-01-03T10:18:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:19:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 88.0,
+          "complete": true,
+          "high": 89.5,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 87.7,
+          "open": 89.2,
+          "start": "2000-01-03T10:19:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 480.0,
+          "complete": true,
+          "high": 482.5,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 479.5,
+          "open": 482.0,
+          "start": "2000-01-03T10:19:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 118.0,
+          "complete": true,
+          "high": 118.28,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 116.62,
+          "open": 116.9,
+          "start": "2000-01-03T10:19:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 130.0,
+          "complete": true,
+          "high": 131.75,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 129.65,
+          "open": 131.4,
+          "start": "2000-01-03T10:19:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 783.0,
+          "complete": true,
+          "high": 787.62,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 782.08,
+          "open": 786.7,
+          "start": "2000-01-03T10:19:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 166.0,
+          "complete": true,
+          "high": 166.4,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 164.0,
+          "open": 164.4,
+          "start": "2000-01-03T10:19:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:20:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 89.38,
+          "complete": true,
+          "high": 89.5,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 87.7,
+          "open": 87.88,
+          "start": "2000-01-03T10:20:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 482.3,
+          "complete": true,
+          "high": 482.5,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 479.5,
+          "open": 479.8,
+          "start": "2000-01-03T10:20:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 116.73,
+          "complete": true,
+          "high": 118.28,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 116.62,
+          "open": 118.11,
+          "start": "2000-01-03T10:20:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 131.61,
+          "complete": true,
+          "high": 131.75,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 129.65,
+          "open": 129.86,
+          "start": "2000-01-03T10:20:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 787.25,
+          "complete": true,
+          "high": 787.62,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 782.08,
+          "open": 782.63,
+          "start": "2000-01-03T10:20:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 164.16,
+          "complete": true,
+          "high": 166.4,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 164.0,
+          "open": 166.16,
+          "start": "2000-01-03T10:20:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:21:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 89.32,
+          "complete": true,
+          "high": 89.44,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 89.2,
+          "open": 89.26,
+          "start": "2000-01-03T10:21:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 482.2,
+          "complete": true,
+          "high": 482.4,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 482.0,
+          "open": 482.1,
+          "start": "2000-01-03T10:21:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 116.79,
+          "complete": true,
+          "high": 116.9,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 116.68,
+          "open": 116.84,
+          "start": "2000-01-03T10:21:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 131.54,
+          "complete": true,
+          "high": 131.68,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 131.4,
+          "open": 131.47,
+          "start": "2000-01-03T10:21:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 787.07,
+          "complete": true,
+          "high": 787.44,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 786.7,
+          "open": 786.88,
+          "start": "2000-01-03T10:21:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 164.24,
+          "complete": true,
+          "high": 164.4,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 164.08,
+          "open": 164.32,
+          "start": "2000-01-03T10:21:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:22:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 90.52,
+          "complete": true,
+          "high": 90.64,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 89.2,
+          "open": 89.32,
+          "start": "2000-01-03T10:22:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 484.2,
+          "complete": true,
+          "high": 484.4,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 482.0,
+          "open": 482.2,
+          "start": "2000-01-03T10:22:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 115.69,
+          "complete": true,
+          "high": 116.9,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 115.58,
+          "open": 116.79,
+          "start": "2000-01-03T10:22:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 132.94,
+          "complete": true,
+          "high": 133.08,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 131.4,
+          "open": 131.54,
+          "start": "2000-01-03T10:22:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 790.77,
+          "complete": true,
+          "high": 791.14,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 786.7,
+          "open": 787.07,
+          "start": "2000-01-03T10:22:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 162.64,
+          "complete": true,
+          "high": 164.4,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 162.48,
+          "open": 164.24,
+          "start": "2000-01-03T10:22:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:23:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 91.84,
+          "complete": true,
+          "high": 92.11,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 90.13,
+          "open": 90.49,
+          "start": "2000-01-03T10:23:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 486.55,
+          "complete": true,
+          "high": 487.3,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 483.1,
+          "open": 483.85,
+          "start": "2000-01-03T10:23:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 115.06,
+          "complete": true,
+          "high": 116.02,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 114.78,
+          "open": 115.33,
+          "start": "2000-01-03T10:23:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 134.09,
+          "complete": true,
+          "high": 134.48,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 132.52,
+          "open": 133.04,
+          "start": "2000-01-03T10:23:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 795.21,
+          "complete": true,
+          "high": 797.52,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 787.72,
+          "open": 789.2,
+          "start": "2000-01-03T10:23:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 161.08,
+          "complete": true,
+          "high": 162.8,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 160.56,
+          "open": 162.44,
+          "start": "2000-01-03T10:23:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:24:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 92.92,
+          "complete": true,
+          "high": 93.28,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 91.6,
+          "open": 91.84,
+          "start": "2000-01-03T10:24:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 488.3,
+          "complete": true,
+          "high": 489.05,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 486.05,
+          "open": 486.55,
+          "start": "2000-01-03T10:24:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 113.27,
+          "complete": true,
+          "high": 115.5,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 112.58,
+          "open": 115.06,
+          "start": "2000-01-03T10:24:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 135.98,
+          "complete": true,
+          "high": 136.51,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 133.57,
+          "open": 134.09,
+          "start": "2000-01-03T10:24:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 798.63,
+          "complete": true,
+          "high": 800.11,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 794.01,
+          "open": 795.21,
+          "start": "2000-01-03T10:24:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 159.28,
+          "complete": true,
+          "high": 161.56,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 158.92,
+          "open": 161.08,
+          "start": "2000-01-03T10:24:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:25:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 94.21,
+          "complete": true,
+          "high": 94.45,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 92.59,
+          "open": 92.92,
+          "start": "2000-01-03T10:25:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 489.35,
+          "complete": true,
+          "high": 489.85,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 487.6,
+          "open": 488.85,
+          "start": "2000-01-03T10:25:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 112.25,
+          "complete": true,
+          "high": 113.63,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 111.81,
+          "open": 113.27,
+          "start": "2000-01-03T10:25:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 137.21,
+          "complete": true,
+          "high": 137.73,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 135.63,
+          "open": 135.98,
+          "start": "2000-01-03T10:25:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 801.78,
+          "complete": true,
+          "high": 802.98,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 797.8,
+          "open": 798.63,
+          "start": "2000-01-03T10:25:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 157.84,
+          "complete": true,
+          "high": 159.6,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 157.36,
+          "open": 159.28,
+          "start": "2000-01-03T10:25:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:26:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 95.11,
+          "complete": true,
+          "high": 95.44,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 93.76,
+          "open": 94.21,
+          "start": "2000-01-03T10:26:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 492.6,
+          "complete": true,
+          "high": 493.85,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 488.55,
+          "open": 489.35,
+          "start": "2000-01-03T10:26:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 111.32,
+          "complete": true,
+          "high": 112.5,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 110.96,
+          "open": 112.25,
+          "start": "2000-01-03T10:26:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 137.94,
+          "complete": true,
+          "high": 138.29,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 136.72,
+          "open": 137.59,
+          "start": "2000-01-03T10:26:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 805.94,
+          "complete": true,
+          "high": 806.77,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 800.67,
+          "open": 801.78,
+          "start": "2000-01-03T10:26:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 156.12,
+          "complete": true,
+          "high": 158.28,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 155.8,
+          "open": 157.84,
+          "start": "2000-01-03T10:26:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:27:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 96.73,
+          "complete": true,
+          "high": 97.18,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 94.66,
+          "open": 95.11,
+          "start": "2000-01-03T10:27:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 494.45,
+          "complete": true,
+          "high": 495.25,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 491.95,
+          "open": 492.6,
+          "start": "2000-01-03T10:27:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 110.08,
+          "complete": true,
+          "high": 111.65,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 109.83,
+          "open": 111.32,
+          "start": "2000-01-03T10:27:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 140.22,
+          "complete": true,
+          "high": 141.09,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 137.38,
+          "open": 137.94,
+          "start": "2000-01-03T10:27:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 809.27,
+          "complete": true,
+          "high": 810.38,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 805.2,
+          "open": 805.94,
+          "start": "2000-01-03T10:27:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 154.92,
+          "complete": true,
+          "high": 156.72,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 154.48,
+          "open": 156.12,
+          "start": "2000-01-03T10:27:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:28:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 97.78,
+          "complete": true,
+          "high": 98.23,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 96.43,
+          "open": 96.73,
+          "start": "2000-01-03T10:28:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 496.15,
+          "complete": true,
+          "high": 496.8,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 494.0,
+          "open": 494.45,
+          "start": "2000-01-03T10:28:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 109.09,
+          "complete": true,
+          "high": 110.3,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 108.76,
+          "open": 110.08,
+          "start": "2000-01-03T10:28:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 141.51,
+          "complete": true,
+          "high": 142.07,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 139.76,
+          "open": 140.22,
+          "start": "2000-01-03T10:28:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 813.25,
+          "complete": true,
+          "high": 813.99,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 808.25,
+          "open": 809.27,
+          "start": "2000-01-03T10:28:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 152.76,
+          "complete": true,
+          "high": 155.52,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 152.16,
+          "open": 154.92,
+          "start": "2000-01-03T10:28:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:29:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 98.41,
+          "complete": true,
+          "high": 98.71,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 97.36,
+          "open": 98.11,
+          "start": "2000-01-03T10:29:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 498.4,
+          "complete": true,
+          "high": 498.85,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 495.55,
+          "open": 496.15,
+          "start": "2000-01-03T10:29:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 107.91,
+          "complete": true,
+          "high": 109.39,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 107.69,
+          "open": 109.09,
+          "start": "2000-01-03T10:29:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 142.7,
+          "complete": true,
+          "high": 143.16,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 141.2,
+          "open": 141.51,
+          "start": "2000-01-03T10:29:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 816.02,
+          "complete": true,
+          "high": 817.04,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 811.86,
+          "open": 813.25,
+          "start": "2000-01-03T10:29:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 151.36,
+          "complete": true,
+          "high": 153.16,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 150.76,
+          "open": 152.76,
+          "start": "2000-01-03T10:29:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:30:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 100.36,
+          "complete": true,
+          "high": 101.11,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 97.93,
+          "open": 98.41,
+          "start": "2000-01-03T10:30:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 500.2,
+          "complete": true,
+          "high": 500.8,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 498.0,
+          "open": 498.4,
+          "start": "2000-01-03T10:30:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 107.08,
+          "complete": true,
+          "high": 108.32,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 106.78,
+          "open": 107.91,
+          "start": "2000-01-03T10:30:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 144.28,
+          "complete": true,
+          "high": 144.59,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 142.28,
+          "open": 142.7,
+          "start": "2000-01-03T10:30:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 821.02,
+          "complete": true,
+          "high": 822.4,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 814.63,
+          "open": 816.02,
+          "start": "2000-01-03T10:30:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 150.52,
+          "complete": true,
+          "high": 151.92,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 150.12,
+          "open": 150.92,
+          "start": "2000-01-03T10:30:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:31:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 101.47,
+          "complete": true,
+          "high": 101.95,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 99.97,
+          "open": 100.36,
+          "start": "2000-01-03T10:31:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 502.35,
+          "complete": true,
+          "high": 502.75,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 499.65,
+          "open": 500.2,
+          "start": "2000-01-03T10:31:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 105.6,
+          "complete": true,
+          "high": 107.5,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 105.19,
+          "open": 107.08,
+          "start": "2000-01-03T10:31:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 145.54,
+          "complete": true,
+          "high": 145.96,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 144.0,
+          "open": 144.28,
+          "start": "2000-01-03T10:31:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 824.25,
+          "complete": true,
+          "high": 825.64,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 820.09,
+          "open": 821.02,
+          "start": "2000-01-03T10:31:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 147.92,
+          "complete": true,
+          "high": 151.16,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 146.92,
+          "open": 150.52,
+          "start": "2000-01-03T10:31:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:32:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 102.52,
+          "complete": true,
+          "high": 102.64,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 101.2,
+          "open": 101.32,
+          "start": "2000-01-03T10:32:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 504.2,
+          "complete": true,
+          "high": 504.4,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 502.0,
+          "open": 502.2,
+          "start": "2000-01-03T10:32:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 104.69,
+          "complete": true,
+          "high": 105.9,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 104.58,
+          "open": 105.79,
+          "start": "2000-01-03T10:32:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 146.94,
+          "complete": true,
+          "high": 147.08,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 145.4,
+          "open": 145.54,
+          "start": "2000-01-03T10:32:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 827.77,
+          "complete": true,
+          "high": 828.14,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 823.7,
+          "open": 824.07,
+          "start": "2000-01-03T10:32:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 146.64,
+          "complete": true,
+          "high": 148.4,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 146.48,
+          "open": 148.24,
+          "start": "2000-01-03T10:32:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:33:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 103.72,
+          "complete": true,
+          "high": 103.84,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 102.4,
+          "open": 102.52,
+          "start": "2000-01-03T10:33:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 506.2,
+          "complete": true,
+          "high": 506.4,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 504.0,
+          "open": 504.2,
+          "start": "2000-01-03T10:33:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 103.59,
+          "complete": true,
+          "high": 104.8,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 103.48,
+          "open": 104.69,
+          "start": "2000-01-03T10:33:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 148.34,
+          "complete": true,
+          "high": 148.48,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 146.8,
+          "open": 146.94,
+          "start": "2000-01-03T10:33:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 831.47,
+          "complete": true,
+          "high": 831.84,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 827.4,
+          "open": 827.77,
+          "start": "2000-01-03T10:33:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 145.04,
+          "complete": true,
+          "high": 146.8,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 144.88,
+          "open": 146.64,
+          "start": "2000-01-03T10:33:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:34:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 102.28,
+          "complete": true,
+          "high": 104.02,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 102.1,
+          "open": 103.84,
+          "start": "2000-01-03T10:34:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 503.8,
+          "complete": true,
+          "high": 506.7,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 503.5,
+          "open": 506.4,
+          "start": "2000-01-03T10:34:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 104.91,
+          "complete": true,
+          "high": 105.08,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 103.32,
+          "open": 103.48,
+          "start": "2000-01-03T10:34:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 146.66,
+          "complete": true,
+          "high": 148.69,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 146.45,
+          "open": 148.48,
+          "start": "2000-01-03T10:34:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 827.03,
+          "complete": true,
+          "high": 832.39,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 826.48,
+          "open": 831.84,
+          "start": "2000-01-03T10:34:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 146.96,
+          "complete": true,
+          "high": 147.2,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 144.64,
+          "open": 144.88,
+          "start": "2000-01-03T10:34:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:35:00+05:30"
+    },
+    {
+      "bars": {
+        "NIFTY_CE": {
+          "close": 102.28,
+          "complete": true,
+          "high": 102.4,
+          "instrument_id": "fixture:NIFTY_CE",
+          "low": 102.22,
+          "open": 102.34,
+          "start": "2000-01-03T10:35:00+05:30"
+        },
+        "NIFTY_INDEX": {
+          "close": 503.8,
+          "complete": true,
+          "high": 504.0,
+          "instrument_id": "fixture:NIFTY_INDEX",
+          "low": 503.7,
+          "open": 503.9,
+          "start": "2000-01-03T10:35:00+05:30"
+        },
+        "NIFTY_PE": {
+          "close": 104.91,
+          "complete": true,
+          "high": 104.97,
+          "instrument_id": "fixture:NIFTY_PE",
+          "low": 104.8,
+          "open": 104.86,
+          "start": "2000-01-03T10:35:00+05:30"
+        },
+        "SENSEX_CE": {
+          "close": 146.66,
+          "complete": true,
+          "high": 146.8,
+          "instrument_id": "fixture:SENSEX_CE",
+          "low": 146.59,
+          "open": 146.73,
+          "start": "2000-01-03T10:35:00+05:30"
+        },
+        "SENSEX_INDEX": {
+          "close": 827.03,
+          "complete": true,
+          "high": 827.4,
+          "instrument_id": "fixture:SENSEX_INDEX",
+          "low": 826.85,
+          "open": 827.21,
+          "start": "2000-01-03T10:35:00+05:30"
+        },
+        "SENSEX_PE": {
+          "close": 146.96,
+          "complete": true,
+          "high": 147.04,
+          "instrument_id": "fixture:SENSEX_PE",
+          "low": 146.8,
+          "open": 146.88,
+          "start": "2000-01-03T10:35:00+05:30"
+        }
+      },
+      "observed_at": "2000-01-03T10:36:00+05:30"
+    }
+  ],
+  "schema": "vega-six-chart-bars-v1"
+}

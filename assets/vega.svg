@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 276" width="1200" height="276" role="img" aria-labelledby="title desc">
+  <title id="title">VEGA Lab</title>
+  <desc id="desc">NIFTY and SENSEX signal replay, with an illustrative candlestick reversal and a moving average.</desc>
+  <defs>
+    <pattern id="mesh" width="46" height="42" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V42" fill="none" stroke="#213745" stroke-width="1.5"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#0a1119"/><stop offset="1" stop-color="#0a1119" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="edge"><rect width="1200" height="276" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1200" height="276" fill="#0a1119"/>
+    <rect x="495" width="705" height="276" fill="url(#mesh)"/>
+    <rect x="495" width="250" height="276" fill="url(#fade)"/>
+    <path d="M615 115C721 73 770 166 883 148S1030 78 1230 106" fill="none" stroke="#75ddff" stroke-width="3"/>
+    <path d="M620 200H1165" stroke="#47e0bb" stroke-dasharray="4 7" opacity=".7"/>
+    <path d="M620 185H1165V201H620Z" fill="#53ddb3" opacity=".07"/>
+    <g stroke="#ff918d" stroke-width="2.5" fill="#101923">
+      <path d="M643 37v58m54-36v61m27-26v50m54-42v78m27-35v57m135-99v48m81-99v72m81-63v48"/>
+      <path d="M636 52h14v31h-14zM690 73h14v33h-14zM717 108h14v24h-14zM771 120h14v42h-14zM798 163h14v26h-14zM933 115h14v25h-14zM1014 70h14v37h-14zM1095 71h14v17h-14z"/>
+    </g>
+    <g stroke="#53ddb3" stroke-width="2.5" fill="#53ddb3">
+      <path d="M670 51v55m81-7v61m81 1v50m27-73v55m27-74v47m27-74v52m54-69v71m27-102v76m54-46v59m27-76v69m54-54v67m27-91v63"/>
+      <path d="M663 67h14v19h-14zM744 115h14v24h-14zM825 175h14v12h-14zM852 151h14v27h-14zM879 135h14v17h-14zM906 107h14v26h-14zM960 91h14v42h-14zM987 61h14v33h-14zM1041 87h14v23h-14zM1068 58h14v27h-14zM1122 49h14v32h-14zM1149 27h14v24h-14z"/>
+    </g>
+    <path d="M859 0v276" stroke="#b0f7ed" stroke-dasharray="4 6" opacity=".45"/>
+    <circle cx="859" cy="152" r="7" fill="#0a1119" stroke="#b0f7ed" stroke-width="3"/>
+    <g transform="translate(60 75) scale(2.1)">
+      <path d="M0 1H8L18 20L28 1H36L19 31H17Z" fill="#75ddff"/>
+      <path d="M13 1H23L18 11Z" fill="#53ddb3"/>
+    </g>
+    <g font-family="Segoe UI,Arial,sans-serif" fill="#f4f8fc">
+      <text x="153" y="137" font-size="82" font-weight="700" letter-spacing="2">VEGA<tspan font-weight="300" fill="#75ddff"> Lab</tspan></text>
+      <text x="64" y="193" font-size="27" fill="#c5d6e4">NIFTY &amp; SENSEX signal replay</text>
+    </g>
+  </g>
+</svg>

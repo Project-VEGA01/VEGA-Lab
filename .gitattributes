@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+demo/index.html linguist-generated=true
+demo/fixture-input.json linguist-generated=true

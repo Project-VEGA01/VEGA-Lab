@@ -1,0 +1,25 @@
+# Local interpreters and test output
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+.DS_Store
+
+# Exports, private inputs, settings and browser review notes
+.env
+.env.*
+*.dpapi
+*.pem
+*.key
+*.log
+data/
+outputs/
+local/
+*.csv
+*.parquet
+*.json
+!demo/fixture-input.json
+*.html
+!s1_replay_viewer.html
+!demo/index.html
