@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>VEGA Lab · Paper trading</title>
+<style>
+:root{color-scheme:dark;--ink:#edf4fa;--muted:#aabacc;--line:#293a4c;--surface:#101a25;--deep:#0a1017;--blue:#75ddff;--green:#55dfb5;--red:#ff948b;--gold:#f5cb79;--mono:Consolas,'Courier New',monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--deep);color:var(--ink);font:15px/1.45 "Segoe UI",system-ui,sans-serif}
+main{max-width:1500px;margin:0 auto;padding:0 3.5% 48px}
+header,nav,.row,.buttons,.legend,.bar,.play{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{min-height:76px;border-bottom:1px solid var(--line);padding:12px 0;gap:26px}
+.logo{display:flex;align-items:center;gap:8px;font-size:22px;font-weight:700;letter-spacing:2px}
+.logo b{font-weight:400;color:var(--blue)}
+header small{margin-left:auto;color:var(--green);font:600 12px var(--mono);letter-spacing:1px}
+nav{font-size:14px;font-weight:600;gap:18px}nav b{color:var(--blue)}
+a{color:var(--muted);text-underline-offset:4px}
+a:hover{color:var(--ink)}
+h1,h2,p{margin:0}h1{font-size:clamp(26px,3vw,33px);letter-spacing:-.8px}h2{font-size:17px;font-weight:600}
+.intro{padding:23px 0 21px;justify-content:space-between}.sub,.hint,small,.legend,.context{color:var(--muted);font-size:13px}
+.intro .sub{font-size:14px;margin-top:3px}
+label{display:block;font-size:13px;color:var(--muted);font-weight:500}
+select,button,input,textarea{font:inherit;color:var(--ink);background:var(--deep);border-radius:6px;border:1px solid #36495e;min-height:40px;padding:8px 11px;max-width:100%;min-width:0}
+select,button,input[type=range],summary{cursor:pointer}
+select,button{font-size:14px;font-weight:550}
+button:hover,select:hover{border-color:var(--blue)}
+button:disabled{opacity:.42;cursor:default}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+select,input,textarea{width:100%}
+#session{width:186px;background:var(--surface)}
+.layout{display:grid;grid-template-columns:minmax(302px,335px) minmax(0,1fr);gap:24px;align-items:start}
+aside{background:var(--surface);border:1px solid var(--line);padding:18px;border-radius:10px}
+aside>*+*{margin-top:15px}
+.buttons{gap:5px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.buttons button{flex:1;padding:6px;background:transparent;border-color:transparent;color:var(--muted)}
+.buttons button[aria-pressed=true]{background:#123241;color:var(--blue);border-color:#306079}
+.hint{min-height:36px;line-height:1.5}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label :is(input,select){display:block;margin-top:6px}
+.bar{justify-content:space-between;gap:6px}
+.plain{color:var(--blue);border:0;background:transparent;font-size:13px;padding:3px;min-height:28px}
+textarea{font:14px/1.65 var(--mono);resize:vertical;min-height:130px;display:block;margin:5px 0;color:#d9f2fd;tab-size:2}
+.primary{width:100%;font-weight:700;background:var(--blue);border-color:var(--blue);color:#082432;min-height:45px}
+.primary:hover{background:#b0efff}
+details{font-size:13px;color:var(--muted)}summary{color:var(--ink);font-weight:600;padding:4px 0}
+details p{margin:8px 0}code{font-family:var(--mono);color:var(--blue);overflow-wrap:anywhere}
+#message{color:var(--gold);font-size:13px;overflow-wrap:anywhere}
+#message:empty{display:none}
+.output{min-width:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:2px 0 17px;gap:8px}
+.stats div+div{border-left:1px solid var(--line);padding-left:18px}
+.stats strong{display:block;font:600 clamp(20px,2vw,28px)/1.4 var(--mono);margin-top:3px}
+.up{color:var(--green)}.down{color:var(--red)}.gold{color:var(--gold)}
+.plot{background:#0e1721;border:1px solid var(--line);border-radius:10px;padding:15px 17px}
+.legend{font:12px var(--mono);gap:13px}.legend b{font-weight:500}
+#plot{display:block;width:100%;height:clamp(225px,30vh,340px);margin:6px 0}
+.play{gap:8px}.play button{padding:6px 12px;min-height:36px}
+input[type=range]{flex:1;accent-color:var(--blue);min-width:90px;margin:0;padding:0}
+#clock{font:14px var(--mono);color:var(--blue)}
+#state{font:13px/1.55 var(--mono);margin-top:9px;color:var(--muted)}
+.bar.trades{margin:16px 0 6px}
+table{border-collapse:collapse;width:100%;font:14px/1.4 var(--mono);text-align:left;white-space:nowrap}
+th,td{padding:9px 11px;border-bottom:1px solid var(--line)}
+th{font:500 12px 'Segoe UI',sans-serif;background:var(--surface);color:var(--muted)}
+th:last-child,td:last-child{text-align:right}
+.scroll{overflow-x:auto}.context{margin-top:12px;overflow-wrap:anywhere}
+#comparison{margin:3px 0 14px;color:var(--blue)}
+#guide{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;line-height:1.7}
+[hidden]{display:none!important}
+@media(max-width:980px){.layout{grid-template-columns:285px minmax(0,1fr);gap:16px}main{padding-inline:16px}aside{padding:14px}.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(3){padding:0;border:0}.plot{padding:12px}.play input{order:5;flex-basis:100%}#clock{margin-left:auto}}
+@media(max-width:760px){.layout{display:flex;flex-direction:column}.layout>*{width:100%}.stats{padding-top:5px}header{gap:12px}header small{font-size:10px}nav{order:3;width:100%}.intro{padding:16px 0}.intro .row{width:100%;justify-content:space-between}aside>*+*{margin-top:11px}.hint{min-height:0}textarea{font-size:13px;min-height:104px}.play button{padding:5px 9px}#plot{height:235px}th,td{padding:8px}#session{flex:1}main{padding-inline:12px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="logo"><svg width="33" height="30" viewBox="0 0 36 32" aria-hidden="true"><path d="M0 1H8L18 20L28 1H36L19 31H17Z" fill="#75ddff"/><path d="M13 1H23L18 11Z" fill="#53ddb3"/></svg>VEGA <b>LAB</b></div>
+<nav aria-label="Experiment"><b>Paper trading</b><a id="replay" href="index.html" hidden>Signal replay</a><a href="#guide">How it works</a></nav>
+<small>OFFLINE · SYNTHETIC</small>
+</header>
+<section class="row intro">
+<div><h1>Paper trading</h1><p class="sub">Test a strategy with 1,000 virtual credits. All prices are fictional. No money or broker connection.</p></div>
+<div class="row"><label for="session">Market scenario</label><select id="session"></select></div>
+</section>
+<div class="layout">
+<aside aria-label="Strategy settings">
+<div class="bar"><h2>Strategy</h2><button class="plain" id="reset">Reset settings</button></div>
+<div class="buttons" id="tabs"><button data-id="S1">S1</button><button data-id="S2">S2</button><button data-id="Custom">My rules</button></div>
+<p class="hint" id="description"></p>
+<label id="body-label">S1 · Minimum candle body
+<select id="body"><option value="0.25">0.25 × average range</option><option value="0.4" selected>0.40 × average range</option><option value="0.75">0.75 × average range</option><option value="1.2">1.20 × average range</option></select></label>
+<div class="pair" id="s2-options">
+<label>EMA gap<select id="gap"><option value="0">0 points</option><option value="1" selected>1 point</option><option value="2">2 points</option><option value="4">4 points</option></select></label>
+<label>Confirmation<select id="delay"><option value="3">Up to 3 min</option><option value="0">Instant only</option></select></label>
+</div>
+<section id="edit">
+<div class="bar"><label for="rules">Rules · first match wins</label><button class="plain" id="example">Load example</button></div>
+<textarea id="rules" spellcheck="false" maxlength="3000" rows="5" autocapitalize="off"></textarea>
+<div class="bar"><button class="plain" id="load">Import .txt</button><button class="plain" id="save">Save rules</button></div>
+<input type="file" id="file" accept=".txt,text/plain" hidden>
+<details><summary>Rule examples and fields</summary>
+<p>Write one action per line. Try <code>EXIT if held &gt;= 5</code> above the entry rules. Use <code>CALL</code>, <code>PUT</code>, <code>EXIT</code> or <code>WAIT</code> followed by <code>if</code>.</p>
+<p>Use <code>&lt; &gt; &lt;= &gt;= == !=</code> to compare numbers. Combine tests with <code>and</code> or <code>or</code>. The <code>and</code> tests are grouped first.</p>
+<p>Flags<br><code>s1_entry s1_exit s2_call s2_put flat in_call in_put</code></p>
+<p>Values<br><code>open high low close previous change ema9 ema20 ema200 sensex call put sensex_call sensex_put held entry premium</code></p>
+<p><code>held</code> counts candles since entry, including the fill candle. <code>entry</code> and <code>premium</code> give purchase and current prices. All three are zero while flat. An unmatched line falls through to the next rule.</p>
+</details>
+</section>
+<div class="pair">
+<label>Fee per side<input type="number" min="0" max="10" step=".01" id="fee" value="0.10" required></label>
+<label>Slippage per side<input type="number" min="0" max="10" step=".01" id="slip" value="0.05" required></label>
+</div>
+<button class="primary" id="run">Run paper test</button>
+<p id="message" role="status"></p>
+</aside>
+<section class="output" aria-label="Paper test results" tabindex="-1">
+<div class="stats">
+<div><small>Net credits</small><strong id="net"></strong></div>
+<div><small>Closed trades</small><strong id="count"></strong></div>
+<div><small>Trading costs</small><strong id="cost"></strong></div>
+<div><small>Max drawdown</small><strong id="dd"></strong></div>
+</div>
+<p id="comparison" class="context" hidden></p>
+<div class="plot">
+<div class="bar"><h2 id="result-title"></h2><div class="legend"><b class="gold">EMA 200</b><b class="up">▲ Buy</b><b class="down">▼ Sell</b></div></div>
+<svg id="plot" role="img" aria-label="Synthetic Nifty index candles, EMA 200 and option fills"></svg>
+<div class="play">
+<button id="start">Start</button><button id="next">Next bar</button><button id="end">End</button>
+<input type="range" id="frame" min="0" aria-label="Completed candles">
+<span id="clock"></span>
+</div>
+<p id="state"></p>
+</div>
+<div class="bar trades"><h2>Order history</h2><button class="plain" id="csv">Download CSV</button></div>
+<div class="scroll"><table><thead><tr><th>Fill time</th><th>Action</th><th>Option</th><th>Price</th><th>Reason</th><th>Trade net</th></tr></thead><tbody id="orders"></tbody></table></div>
+<p class="context" id="caption"></p>
+</section>
+</div>
+<details id="guide">
+<summary>How paper trading works · Costs, timing and custom Python</summary>
+<p>Each test starts fresh. A signal uses completed one-minute candles. The next candle’s opening option price determines the simulated fill. A call follows a bullish signal and a put follows a bearish signal. The index is only a reference. Markers show when an option changed hands.</p>
+<p>Only one fictional unit can be held at a time. Repeating its direction does nothing. Switching sells first. The last opening price closes any position and the two final closes cannot start trades. The market and option prices are scripted together. They cannot predict performance.</p>
+<p>Slippage raises a buy price and lowers a sale price. Both sides also pay the selected fee. These illustrative costs include no broker or tax schedule. Net credits include the current option at its closing price. Drawdown measures the largest fall in account value from a previous peak at a candle close.</p>
+<p>Save rules as text before closing this tab. To bring your own Python strategy, copy <code>examples/my_strategy.py</code> and follow the instructions in <code>PAPER.md</code>. Only run code you understand and trust. The browser accepts plain rule text and cannot run Python.</p>
+</details>
+</main>
+<script id="paper-data" type="application/json">__PAPER_PAYLOAD__</script>
+<script>__PAPER_ENGINE__</script>
+<script>__PAPER_VIEW__</script>
+</body>
+</html>

@@ -23,3 +23,5 @@ local/
 *.html
 !s1_replay_viewer.html
 !demo/index.html
+!paper_view.html
+!demo/paper.html

@@ -141,10 +141,12 @@ def render_html(template, payload):
 
 
 def export_visual(out, *, demo=False, input_path=None, allow_nonreal=False,
-                  template_path=None):
+                  template_path=None, with_paper=False):
     """Publish only to a newly created directory after all validation succeeds."""
     if demo == (input_path is not None):
         raise ValueError("choose exactly one of demo or input_path")
+    if with_paper and not demo:
+        raise ValueError("paper trading uses only the synthetic demo")
     out = Path(out)
     if out.exists() or out.is_symlink():
         raise FileExistsError("output already exists; use a new directory")
@@ -189,6 +191,8 @@ def export_visual(out, *, demo=False, input_path=None, allow_nonreal=False,
     })
     if demo:
         payload["manifest"]["ema_demo"] = scenarios()
+        if with_paper:
+            payload["manifest"]["paper_demo"] = True
     html_bytes = render_html(template, payload).encode("utf-8")
     out.mkdir(parents=True, exist_ok=False)
     # Exclusive creation also rejects an unexpected file appearing during publication.
@@ -197,6 +201,9 @@ def export_visual(out, *, demo=False, input_path=None, allow_nonreal=False,
     if fixture_bytes is not None:
         with (out / "fixture-input.json").open("xb") as destination:
             destination.write(fixture_bytes)
+    if with_paper:
+        from paper import export_paper
+        export_paper(out / 'paper.html', link_replay=True)
     return payload
 
 
@@ -208,9 +215,10 @@ def main(argv=None):
     parser.add_argument("--allow-nonreal", action="store_true",
                         help="explicitly allow fixture, synthetic or proxy input")
     parser.add_argument("--out", required=True, type=Path, help="NEW output directory")
+    parser.add_argument("--with-paper", action="store_true", help="include synthetic paper trading with --demo")
     args = parser.parse_args(argv)
     payload = export_visual(args.out, demo=args.demo, input_path=args.input,
-                            allow_nonreal=args.allow_nonreal)
+                            allow_nonreal=args.allow_nonreal, with_paper=args.with_paper)
     print(stable_json({"kind": payload["manifest"]["kind"], "frames": len(payload["frames"]),
                        "fixture": payload["fixture"], "pnl_computed": False,
                        "output": str((args.out / HTML_NAME).resolve())}))

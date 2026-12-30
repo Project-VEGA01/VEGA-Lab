@@ -1,5 +1,7 @@
 # Replay guide
 
+This guide covers the signal viewer. For virtual trades, editable rules and custom Python strategies, see [Paper trading](PAPER.md).
+
 ## What a frame means
 
 A candle labelled 10:20 covers the minute that begins at 10:20 in India. VEGA can first evaluate its completed values at 10:21. The clock shows that observation time. A common source of misleading backtests is using the closing price before that minute ends. This is called *look-ahead bias*.
